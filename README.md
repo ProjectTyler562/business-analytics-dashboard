@@ -4,7 +4,7 @@ A business analytics dashboard for **Northside Coffee & Tea**, a fictional coffe
 
 I built it as a portfolio project to show app development, data analysis and AI automation working together in one product.
 
-**Live demo:** _coming soon_ (read-only: browse everything, but saving and deleting are turned off)
+**Live demo:** [northside-coffee-analytics.vercel.app](https://northside-coffee-analytics.vercel.app) (read-only: browse everything and try the AI, but saving and deleting are turned off)
 
 ## What it does
 
