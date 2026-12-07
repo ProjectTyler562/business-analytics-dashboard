@@ -6,12 +6,33 @@ I built it as a portfolio project to show app development, data analysis and AI 
 
 **Live demo:** [northside-coffee-analytics.vercel.app](https://northside-coffee-analytics.vercel.app) (read-only: browse everything and try the AI, but saving and deleting are turned off)
 
+![Sales dashboard with six KPI cards and a weekly revenue chart compared with the previous period](docs/screenshots/dashboard.png)
+
 ## What it does
 
 - **Dashboard.** Revenue, orders, average order value, gross margin, customers and refund rate for any date range. Each one is compared with the previous period. There's a trend chart (switch between chart and table), sales by category and channel, top products, and the products rising or falling fastest. Filters live in the URL, so any view can be bookmarked or shared.
 - **Products, customers and orders.** Search, sort, filter and page through each list. Create, edit and delete with checks on the server: prices come from the database, never the browser. A product that has sold can only be made inactive, and a customer with orders can't be deleted.
 - **AI insights.** One click turns the current dashboard view into 3–6 prioritised findings. Each finding lists the facts it's based on and has a badge showing whether its numbers checked out.
 - **Ask your data.** Ask a question in plain English, for example "Which category grew the most?". Claude answers using six read-only lookup tools and shows which lookups it used.
+
+## Screenshots
+
+**AI insights and Ask your data.** Each finding shows the figures it's based on and a "Numbers checked against the database" badge.
+
+![AI insights page with six prioritised findings and an answer to "Which category grew the most?"](docs/screenshots/ai-insights.png)
+
+<details>
+<summary>Full dashboard, records and mobile</summary>
+
+![Full dashboard: KPIs, revenue trend, revenue by category, sales channel split and top products](docs/screenshots/dashboard-full.png)
+
+![Orders list with search, status filter and sortable columns](docs/screenshots/orders.png)
+
+![Products list with SKU, category, price, margin and units sold](docs/screenshots/products.png)
+
+<img src="docs/screenshots/dashboard-mobile.png" width="320" alt="Dashboard on a phone, with the navigation as five tabs across the top">
+
+</details>
 
 ## How the AI is kept honest
 
